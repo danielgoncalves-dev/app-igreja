@@ -1,0 +1,2 @@
+Visitante: nome, telefone, tem whatsapp? endereço, congrega?, precisa de oração? como chegou ate a igreja(redes sociais, amigos, mora proximo e viu)? 
+Membro: nome, telefone, tem whatsapp?, endereço, data de nascimento, quanto tempo esta na igreja, é batizado?, email, contato de emergencia, exerce algum serviço na igreja? presença nos cultos, escolas ministerias
